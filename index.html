@@ -601,7 +601,80 @@ body.cut-house-active .cut-house-trigger {
   }
 
 }
-    
+    /* JC II — PUBLICATION INFORMATION */
+
+.oth-publication {
+  width: 100%;
+  margin: 0 0 40px 0;
+}
+
+.oth-gallery {
+  margin-bottom: 0;
+}
+
+.oth-publication-text {
+  max-width: 520px;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.oth-publication-text p {
+  margin: 0;
+}
+
+.oth-publication-text p + p {
+  margin-top: 16px;
+}
+
+
+/* JC II — PARIS LAUNCH */
+
+.oth-launch {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 480px);
+  align-items: start;
+  gap: 24px;
+  padding-top: 24px;
+  margin-bottom: 64px;
+  border-top: 0.5px solid #000;
+}
+
+.oth-launch-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.oth-launch-text {
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.oth-launch-text p {
+  margin: 0;
+}
+
+.oth-launch-text p + p {
+  margin-top: 16px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+  .oth-launch {
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .oth-publication {
+    margin-bottom: 28px;
+  }
+
+} 
   </style>
 </head>
 
@@ -634,59 +707,101 @@ body.cut-house-active .cut-house-trigger {
 
 <main class="jc-exhibition">
 
-<div class="oth-gallery">
+<!-- JC II — ON THE HOUSE / PUBLICATION -->
 
-  <div class="oth-scroll" id="othScroll" tabindex="0"
-       aria-label="On the House documentation">
+<section class="oth-publication">
 
-    <img src="img/2026_JCII_OnTheHouse/POSTER_JC_II_OTH.jpg" alt="On the House — Poster">
+  <div class="oth-gallery">
 
-    <img src="JCII_OTH_WEB01.jpeg" alt="On the House — 01">
+    <div class="oth-scroll" id="othScroll" tabindex="0"
+         aria-label="On the House documentation">
 
-    <img src="JCII_OTH_WEB02.jpeg" alt="On the House — 02">
+      <img src="JCII_OTH_WEB01.jpeg" alt="On the House — 01">
+      <img src="JCII_OTH_WEB02.jpeg" alt="On the House — 02">
+      <img src="JCII_OTH_WEB03.jpeg" alt="On the House — 03">
+      <img src="JCII_OTH_WEB04.jpeg" alt="On the House — 04">
+      <img src="JCII_OTH_WEB05.jpeg" alt="On the House — 05">
 
-    <img src="JCII_OTH_WEB03.jpeg" alt="On the House — 03">
+    </div>
 
-    <img src="JCII_OTH_WEB04.jpeg" alt="On the House — 04">
+    <div class="oth-gallery-footer">
 
-    <img src="JCII_OTH_WEB05.jpeg" alt="On the House — 05">
+      <span>ON THE HOUSE</span>
 
-  </div>
+      <div class="oth-arrows">
 
-  <div class="oth-gallery-footer">
+        <button type="button" aria-label="Previous image"
+          onclick="document.getElementById('othScroll').scrollBy({left:-500,behavior:'smooth'})">
+          &larr;
+        </button>
 
-    <span><em>On the House</em>, 2026</span>
+        <button type="button" aria-label="Next image"
+          onclick="document.getElementById('othScroll').scrollBy({left:500,behavior:'smooth'})">
+          &rarr;
+        </button>
 
-    <div class="oth-arrows">
+      </div>
 
-      <button type="button" aria-label="Previous image"
-        onclick="document.getElementById('othScroll').scrollBy({left: -500, behavior: 'smooth'})">
-        &larr;
-      </button>
+    </div>
 
-      <button type="button" aria-label="Next image"
-        onclick="document.getElementById('othScroll').scrollBy({left: 500, behavior: 'smooth'})">
-        &rarr;
-      </button>
+    <div class="oth-publication-text">
+
+      <p>A publication by Joseph Cuts</p>
+
+      <p>
+        30 × 100 × 15 mm<br>
+        262 pages<br>
+        First edition of 100 copies<br>
+        October 2026
+      </p>
+
+      <p>
+        Somewhere between a thumb Bible and a pack of Vogue cigarettes.
+        Made to circulate from hand to hand and distributed free of charge.
+      </p>
 
     </div>
 
   </div>
 
-</div>
-          
-  <div class="jc-exhibition-header">
-    <h1><b>Upcoming:</b></h1>
-    <p><u>Alfatih / Anna Rimmel / Arthur Heck / Arthur Poujois / Cyril Tyrone Hübscher / David Meliksetian / 
-      Etienne Eisele / Igor Pjörrt / James Bantone / Marius Erler / Marouane Bakhti / Maurice Sachs / Max Fingerhuth / 
-      Nolan Lucidi / Oz Oderbolz / Pavle Nikolić / Rasmus Myrup / Ryan D. Petersen / 
-      Sam Cottington / Sebastjan Brank / Virginie Sistek</u></p>
-<em>On the House</em>
-    <p class="jc-exhibition-meta">
-      October 20, 2026, 7PM — 10PM<br>
-      Le Clavelin, 44 Rue Claude Rodier, 75009 Paris
+</section>
+
+
+<!-- JC II — PARIS LAUNCH -->
+
+<section class="oth-launch">
+
+  <img class="oth-launch-poster"
+       src="img/2026_JCII_OnTheHouse/POSTER_JC_II_OTH.jpg"
+       alt="On the House — Paris launch poster"
+       loading="lazy">
+
+  <div class="oth-launch-text">
+
+    <p><em>On the House</em> — Paris launch</p>
+
+    <p>
+      Alfatih / Anna Rimmel / Arthur Heck / Arthur Poujois /
+      Cyril Tyrone Hübscher / David Meliksetian /
+      Etienne Eisele / Igor Pjörrt / James Bantone /
+      Marius Erler / Marouane Bakhti / Maurice Sachs /
+      Max Fingerhuth / Nolan Lucidi / Oz Oderbolz /
+      Pavle Nikolić / Rasmus Myrup / Ryan D. Petersen /
+      Sam Cottington / Sebastjan Brank / Virginie Sistek
     </p>
+
+    <p>
+      October 20, 2026, 7PM — 10PM<br>
+      Le Clavelin<br>
+      44 Rue Claude Rodier, 75009 Paris
+    </p>
+
   </div>
+
+</section>
+
+
+<!-- JC I — AISHA ALTENHOFEN -->
 
   <div class="jc-exhibition-header">
     <h1><u>Aisha Altenhofen</u></h1>
