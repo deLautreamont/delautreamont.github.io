@@ -516,18 +516,19 @@ body.cut-house-active .cut-house-trigger {
   padding: 0 20px 18px 20px;
 }
 }
-    /* JC II — ON THE HOUSE */
+/* JC II — ON THE HOUSE */
 
 .oth-gallery {
   width: 100%;
+  max-width: 100%;
   min-width: 0;
-  margin: 20px 0 60px 0;
+  margin: 0 0 24px 0;
 }
 
 .oth-scroll {
   display: flex;
   flex-direction: row;
-  align-items: center;
+  align-items: stretch;
   gap: 0;
   width: 100%;
   margin: 0;
@@ -546,12 +547,12 @@ body.cut-house-active .cut-house-trigger {
 .oth-scroll img {
   display: block;
   flex: 0 0 auto;
-  height: 380px;
+  height: 420px;
   width: auto;
   max-width: none;
   margin: 0;
   padding: 0;
-  border: none;
+  border: 0;
   object-fit: contain;
 }
 
@@ -559,15 +560,15 @@ body.cut-house-active .cut-house-trigger {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 6px;
-  font-size: 12px;
+  margin-top: 8px;
+  font-size: 13px;
   line-height: 1.25;
 }
 
 .oth-arrows {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
 }
 
 .oth-arrows button {
@@ -576,7 +577,7 @@ body.cut-house-active .cut-house-trigger {
   padding: 0;
   margin: 0;
   font-family: inherit;
-  font-size: 24px;
+  font-size: 20px;
   font-weight: normal;
   line-height: 1;
   color: inherit;
@@ -592,15 +593,11 @@ body.cut-house-active .cut-house-trigger {
 @media (max-width: 700px) {
 
   .oth-scroll img {
-    height: 240px;
+    height: 260px;
   }
 
   .oth-gallery {
-    margin-bottom: 40px;
-  }
-
-  .oth-arrows {
-    gap: 12px;
+    margin-bottom: 24px;
   }
 
 }
@@ -637,25 +634,22 @@ body.cut-house-active .cut-house-trigger {
 
 <main class="jc-exhibition">
 
-        <figure class="jc-figure jc-figure--large">
-      <img src="img/2026_JCII_OnTheHouse/POSTER_JC_II_OTH.jpg" alt="Installation view of Aisha Altenhofen, The Exact Opposite of Precision, Joseph Cuts, Basel" loading="lazy">
-
-          <div class="oth-gallery">
+<div class="oth-gallery">
 
   <div class="oth-scroll" id="othScroll" tabindex="0"
        aria-label="On the House documentation">
 
-    <img src="img/2026_JCII_OTH/JCII_OTH_WEB00.png" alt="On the House — 01">
+    <img src="img/2026_JCII_OnTheHouse/POSTER_JC_II_OTH.jpg" alt="On the House — Poster">
 
-    <img src="img/2026_JCII_OTH/JCII_OTH_WEB01.png" alt="On the House — 02">
+    <img src="JCII_OTH_WEB01.jpeg" alt="On the House — 01">
 
-    <img src="img/2026_JCII_OTH/JCII_OTH_WEB02.png" alt="On the House — 03">
+    <img src="JCII_OTH_WEB02.jpeg" alt="On the House — 02">
 
-    <img src="img/2026_JCII_OTH/JCII_OTH_WEB03.png" alt="On the House — 04">
+    <img src="JCII_OTH_WEB03.jpeg" alt="On the House — 03">
 
-    <img src="img/2026_JCII_OTH/JCII_OTH_WEB04.png" alt="On the House — 05">
+    <img src="JCII_OTH_WEB04.jpeg" alt="On the House — 04">
 
-    <img src="img/2026_JCII_OTH/JCII_OTH_WEB05.png" alt="On the House — 06">
+    <img src="JCII_OTH_WEB05.jpeg" alt="On the House — 05">
 
   </div>
 
@@ -666,12 +660,12 @@ body.cut-house-active .cut-house-trigger {
     <div class="oth-arrows">
 
       <button type="button" aria-label="Previous image"
-        onclick="document.getElementById('othScroll').scrollBy({left: -document.getElementById('othScroll').clientWidth * 0.7, behavior: 'smooth'})">
+        onclick="document.getElementById('othScroll').scrollBy({left: -500, behavior: 'smooth'})">
         &larr;
       </button>
 
       <button type="button" aria-label="Next image"
-        onclick="document.getElementById('othScroll').scrollBy({left: document.getElementById('othScroll').clientWidth * 0.7, behavior: 'smooth'})">
+        onclick="document.getElementById('othScroll').scrollBy({left: 500, behavior: 'smooth'})">
         &rarr;
       </button>
 
