@@ -547,7 +547,7 @@ body.cut-house-active .cut-house-trigger {
 .oth-scroll img {
   display: block;
   flex: 0 0 auto;
-  height: 420px;
+  height: 65vh;
   width: auto;
   max-width: none;
   margin: 0;
@@ -631,9 +631,9 @@ body.cut-house-active .cut-house-trigger {
 
 .oth-launch {
   display: grid;
-  grid-template-columns: 220px minmax(0, 480px);
+  grid-template-columns: 380px minmax(0, 480px);
   align-items: start;
-  gap: 24px;
+  gap: 28px;
   padding-top: 24px;
   margin-bottom: 64px;
   border-top: 0.5px solid #000;
@@ -659,19 +659,27 @@ body.cut-house-active .cut-house-trigger {
   margin-top: 16px;
 }
 
+  .oth-launch-text u {
+  text-decoration-thickness: 0.5px;
+  text-underline-offset: 2px;
+}
+
 
 /* MOBILE */
-
 @media (max-width: 700px) {
 
-  .oth-launch {
-    grid-template-columns: 110px minmax(0, 1fr);
-    gap: 16px;
-    margin-bottom: 40px;
+  .oth-scroll img {
+    height: 45vh;
   }
 
-  .oth-publication {
-    margin-bottom: 28px;
+  .oth-launch {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .oth-launch-poster {
+    width: 75%;
+    max-width: 380px;
   }
 
 } 
@@ -715,7 +723,8 @@ body.cut-house-active .cut-house-trigger {
 
     <div class="oth-scroll" id="othScroll" tabindex="0"
          aria-label="On the House documentation">
-
+      
+      <img src="JCII_OTH_WEB00.jpeg" alt="On the House — 00">
       <img src="JCII_OTH_WEB01.jpeg" alt="On the House — 01">
       <img src="JCII_OTH_WEB02.jpeg" alt="On the House — 02">
       <img src="JCII_OTH_WEB03.jpeg" alt="On the House — 03">
@@ -780,15 +789,15 @@ body.cut-house-active .cut-house-trigger {
 
     <p><em>On the House</em> — Paris launch</p>
 
-    <p>
-      Alfatih / Anna Rimmel / Arthur Heck / Arthur Poujois /
-      Cyril Tyrone Hübscher / David Meliksetian /
-      Etienne Eisele / Igor Pjörrt / James Bantone /
-      Marius Erler / Marouane Bakhti / Maurice Sachs /
-      Max Fingerhuth / Nolan Lucidi / Oz Oderbolz /
-      Pavle Nikolić / Rasmus Myrup / Ryan D. Petersen /
-      Sam Cottington / Sebastjan Brank / Virginie Sistek
-    </p>
+<p><u>
+  Alfatih / Anna Rimmel / Arthur Heck / Arthur Poujois /
+  Cyril Tyrone Hübscher / David Meliksetian /
+  Etienne Eisele / Igor Pjörrt / James Bantone /
+  Marius Erler / Marouane Bakhti / Maurice Sachs /
+  Max Fingerhuth / Nolan Lucidi / Oz Oderbolz /
+  Pavle Nikolić / Rasmus Myrup / Ryan D. Petersen /
+  Sam Cottington / Sebastjan Brank / Virginie Sistek
+</u></p>
 
     <p>
       October 20, 2026, 7PM — 10PM<br>
