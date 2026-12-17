@@ -516,6 +516,95 @@ body.cut-house-active .cut-house-trigger {
   padding: 0 20px 18px 20px;
 }
 }
+    /* JC II — ON THE HOUSE */
+
+.oth-gallery {
+  width: 100%;
+  min-width: 0;
+  margin: 20px 0 60px 0;
+}
+
+.oth-scroll {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+
+.oth-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.oth-scroll img {
+  display: block;
+  flex: 0 0 auto;
+  height: 380px;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: none;
+  object-fit: contain;
+}
+
+.oth-gallery-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.25;
+}
+
+.oth-arrows {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.oth-arrows button {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-family: inherit;
+  font-size: 24px;
+  font-weight: normal;
+  line-height: 1;
+  color: inherit;
+  cursor: pointer;
+}
+
+.oth-arrows button:hover {
+  opacity: 0.5;
+}
+
+/* JC II — MOBILE */
+
+@media (max-width: 700px) {
+
+  .oth-scroll img {
+    height: 240px;
+  }
+
+  .oth-gallery {
+    margin-bottom: 40px;
+  }
+
+  .oth-arrows {
+    gap: 12px;
+  }
+
+}
+    
   </style>
 </head>
 
@@ -550,6 +639,47 @@ body.cut-house-active .cut-house-trigger {
 
         <figure class="jc-figure jc-figure--large">
       <img src="img/2026_JCII_OnTheHouse/POSTER_JC_II_OTH.jpg" alt="Installation view of Aisha Altenhofen, The Exact Opposite of Precision, Joseph Cuts, Basel" loading="lazy">
+
+          <div class="oth-gallery">
+
+  <div class="oth-scroll" id="othScroll" tabindex="0"
+       aria-label="On the House documentation">
+
+    <img src="img/2026_JCII_OTH/JCII_OTH_WEB00.png" alt="On the House — 01">
+
+    <img src="img/2026_JCII_OTH/JCII_OTH_WEB01.png" alt="On the House — 02">
+
+    <img src="img/2026_JCII_OTH/JCII_OTH_WEB02.png" alt="On the House — 03">
+
+    <img src="img/2026_JCII_OTH/JCII_OTH_WEB03.png" alt="On the House — 04">
+
+    <img src="img/2026_JCII_OTH/JCII_OTH_WEB04.png" alt="On the House — 05">
+
+    <img src="img/2026_JCII_OTH/JCII_OTH_WEB05.png" alt="On the House — 06">
+
+  </div>
+
+  <div class="oth-gallery-footer">
+
+    <span><em>On the House</em>, 2026</span>
+
+    <div class="oth-arrows">
+
+      <button type="button" aria-label="Previous image"
+        onclick="document.getElementById('othScroll').scrollBy({left: -document.getElementById('othScroll').clientWidth * 0.7, behavior: 'smooth'})">
+        &larr;
+      </button>
+
+      <button type="button" aria-label="Next image"
+        onclick="document.getElementById('othScroll').scrollBy({left: document.getElementById('othScroll').clientWidth * 0.7, behavior: 'smooth'})">
+        &rarr;
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
           
   <div class="jc-exhibition-header">
     <h1><b>Upcoming:</b></h1>
